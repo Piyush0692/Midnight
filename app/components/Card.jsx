@@ -95,7 +95,6 @@ const PromptCard = ({ title, description }) => {
             group-hover:text-white
           "
         >
-          {title}
         </h3>
         <p
           className="

@@ -15,7 +15,6 @@ const Profile = () => {
         hover:shadow-[0_0_25px_rgba(168,85,247,0.25)]
       "
     >
-      {/* Glow Ring */}
       <div
         className="
           absolute inset-0 rounded-full
@@ -24,8 +23,6 @@ const Profile = () => {
           group-hover:border-violet-500
         "
       />
-
-      {/* User Icon */}
       <Icon
         icon="solar:user-bold"
         width="24"

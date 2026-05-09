@@ -88,7 +88,6 @@ const SidebarItem = ({ icon, title }) => {
         width="20"
         className={iconStyles}
       />
-
       <span className="text-[15px] font-medium">
         {title}
       </span>
@@ -98,12 +97,10 @@ const SidebarItem = ({ icon, title }) => {
 
 const SidebarSection = ({ title, items }) => {
   return (
-    <section className="space-y-4">
-      
+    <section className="space-y-4">   
       <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-zinc-500">
         {title}
       </h3>
-
       <div className="space-y-1">
         {items.map((item) => (
           <SidebarItem
@@ -121,8 +118,7 @@ const Sidebar = () => {
   const [isOpen, setIsOpen] = useState(true);
 
   return (
-    <>
-   
+    <> 
       {!isOpen && (
         <button
           onClick={() => setIsOpen(true)}
@@ -158,8 +154,7 @@ const Sidebar = () => {
               : "-translate-x-full absolute"
           }
         `}
-      >
-        
+      >     
         <button
           onClick={() => setIsOpen(false)}
           className="
@@ -195,7 +190,6 @@ const Sidebar = () => {
             </p>
           </div>
         </div>
-
         <button
           className="
             mt-10 flex items-center justify-center gap-2
@@ -209,7 +203,6 @@ const Sidebar = () => {
             icon="solar:add-circle-linear"
             width="18"
           />
-
           New Chat
         </button>
         <div className="mt-12 flex flex-1 flex-col">

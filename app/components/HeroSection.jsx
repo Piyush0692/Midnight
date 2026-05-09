@@ -23,11 +23,9 @@ const HeroSection = () => {
           with precision.
         </p>
       </div>
-
       <div className="mt-14 w-full max-w-5xl">
         <HeroInput />
       </div>
-
       <div className="w-full max-w-7xl">
         <Card />
       </div>

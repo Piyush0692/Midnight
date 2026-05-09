@@ -5,8 +5,6 @@ import { Icon } from "@iconify/react";
 const HeroInput = () => {
   return (
     <section className="w-full px-4 sm:px-6 lg:px-8">
-      
-      {/* Container */}
       <div
         className="
           mx-auto w-full max-w-5xl
@@ -15,7 +13,6 @@ const HeroInput = () => {
           bg-zinc-950 shadow-2xl
         "
       >
-        {/* Textarea */}
         <textarea
           placeholder="Message Midnight Tech AI..."
           className="
@@ -33,8 +30,6 @@ const HeroInput = () => {
             lg:text-base
           "
         />
-
-        {/* Bottom Actions */}
         <div
           className="
             flex items-center justify-between
@@ -44,7 +39,6 @@ const HeroInput = () => {
             sm:px-2
           "
         >
-          {/* Left Icons */}
           <div className="flex items-center gap-2 sm:gap-3">
             {[
               "solar:paperclip-linear",
@@ -70,8 +64,6 @@ const HeroInput = () => {
               </button>
             ))}
           </div>
-
-          {/* Send Button */}
           <button
             className="
               flex h-9 w-9 items-center justify-center
